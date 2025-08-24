@@ -1,0 +1,8 @@
+services:
+  exnode_rss:
+    build: .
+    container_name: exnode_rss
+    volumes:
+      - .:/app
+      - ./log:/var/log
+    restart: unless-stopped
